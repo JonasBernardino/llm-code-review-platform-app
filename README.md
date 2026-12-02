@@ -60,14 +60,3 @@ A interface usa a URL de API configurada no código-fonte. Para outro ambiente, 
 O CSV disponibiliza os registros de resultado das execuções oficiais para inspeção e análises próprias. Ele contém respostas dos modelos e rótulos de referência; confirme as condições de redistribuição do benchmark antes de espelhá-lo ou republicá-lo.
 
 Este repositório não inclui o corpus completo, os documentos Markdown de contexto nem um script autônomo que refaça toda a análise estatística da dissertação. Assim, o CSV permite examinar as saídas exportadas, mas a repetição integral do experimento exige obter esses dados e configurar as credenciais e os serviços necessários. Não execute novas chamadas aos modelos esperando reproduzir exatamente respostas já coletadas: provedores e versões de modelos podem mudar.
-
-## Segurança e redistribuição
-
-- Nunca publique `.env`, senhas, chaves de API ou dumps de banco com credenciais.
-- Revogue e substitua qualquer credencial que tenha sido exposta anteriormente.
-- Verifique a licença do código, do benchmark e dos dados antes de redistribuí-los.
-
-## Licença
-
-A licença de distribuição ainda precisa ser definida pelos mantenedores antes da publicação pública.
-
