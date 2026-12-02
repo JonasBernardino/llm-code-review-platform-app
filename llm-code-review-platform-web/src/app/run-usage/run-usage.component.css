@@ -1,0 +1,13 @@
+:host { display: block; margin-top: 1rem; color: #24324a; }
+.usage-panel { background: #fff; border: 1px solid #dce3f0; border-radius: 12px; padding: 20px; }
+h3 { margin: 0 0 12px; } p { line-height: 1.5; font-size: .875rem; }
+.usage-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(160px,1fr)); gap: 12px; }
+.usage-grid div { border: 1px solid #dce3f0; border-radius: 8px; padding: 14px; }
+strong { font-weight: 650; } .usage-grid strong { display: block; font-size: 1.25rem; }
+span { display: block; font-size: .8rem; margin-top: 6px; }
+label { display: block; margin-top: 18px; font-size: .875rem; }
+input { display: block; box-sizing: border-box; width: 100%; border: 1px solid #c7d2e4; padding: 10px; border-radius: 6px; margin: 6px 0; }
+button { cursor: pointer; border: 1px solid #c7d2e4; background: #f7f9fc; color: #24324a; padding: 9px 14px; border-radius: 6px; margin-top: 10px; }
+button:disabled { cursor: default; opacity: .6; } details { margin-top: 14px; } summary { cursor: pointer; }
+.run-id { overflow-wrap: anywhere; font-family: monospace; } .table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .875rem; } td,th { padding: 10px; border-bottom: 1px solid #dce3f0; text-align: left; }

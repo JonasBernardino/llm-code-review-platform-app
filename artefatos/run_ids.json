@@ -1,0 +1,1015 @@
+{
+  "source": "C:\\Users\\jonas\\OneDrive\\Documentos\\MESTRADO IFPB\\mestrado.pdf",
+  "source_sha256": "55947da703ca966ec3a8edec23a4f436aebfc7728cbd91a4d4073169e95f95ff",
+  "authority": "Lista de execuções válidas indicada pelo usuário; seleção oficial, não declaração de que todas as respostas são válidas.",
+  "runs": [
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 1,
+      "run_id": "191af323-9d11-4dbc-ac24-4ecfb8e2afb5"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 2,
+      "run_id": "5af03d5b-00b9-4127-99f8-e7f7752c3917"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 3,
+      "run_id": "525744f1-98d7-464b-96b9-9853a1f9ba31"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 4,
+      "run_id": "bd253edc-4157-4208-8a3f-dbe399ea59e4"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 5,
+      "run_id": "16a101e8-ab1d-4c2a-9813-7b7a98d2c3e6"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 6,
+      "run_id": "19656c65-c358-40ea-a277-e040653e4788"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 7,
+      "run_id": "10364528-673a-4c9e-bd90-fe1fd9505cf3"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 8,
+      "run_id": "3ba404c4-6fa5-4490-abdf-9fc53b702e8d"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 1,
+      "run_id": "7f7d83d4-464c-4ac1-838d-ec8d3eb33d5c"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 2,
+      "run_id": "20d97977-9fc0-4f3d-abd3-8f8a94ae0d19"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 3,
+      "run_id": "3fbe0288-00b7-4489-a277-0a17867754e6"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 4,
+      "run_id": "9596a36c-9430-4558-9262-e3e68062b757"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 5,
+      "run_id": "4a5f01fd-273e-441c-932a-c8f346fdd0c6"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 6,
+      "run_id": "8f07da66-343e-4d8d-b9d9-cc77365af36d"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 7,
+      "run_id": "80cda2f5-0df9-48bf-9b92-c3127ea8f0d8"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 8,
+      "run_id": "28215a03-fe38-4092-a2b0-0df71dcde0fe"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 1,
+      "run_id": "cb0a2fd6-ead2-45a5-af3c-bbed11e541d2"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 2,
+      "run_id": "1d5b4d78-680f-478d-ada8-9dfdadbce451"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 3,
+      "run_id": "f32147fd-78c6-42d2-a362-a8f307ca05f8"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 4,
+      "run_id": "1c514d94-b760-4d59-807a-423426c73911"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 5,
+      "run_id": "39078558-f9ab-47c6-aa8d-9c02d15acc65"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 6,
+      "run_id": "b2c9906a-873c-47e1-b6e7-714b2a1d9ae9"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 7,
+      "run_id": "ec1d88cf-bc5d-4538-aefb-d7da7f24870c"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 8,
+      "run_id": "aae05776-e6b3-4aa4-b917-994aef779342"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 1,
+      "run_id": "2cdc9477-5abc-46fe-acef-a5c8daeae6e2"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 2,
+      "run_id": "1e1bf941-07e2-4d10-81bb-54dfc0c0518f"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 3,
+      "run_id": "15ae38d8-abda-4cd2-8c8e-fbf9b7d1af63"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 4,
+      "run_id": "408df044-2341-4ee4-9337-07045b8206de"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 5,
+      "run_id": "1e47110f-545c-4f48-bdba-b0e14b50e930"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 6,
+      "run_id": "11a47231-8358-48c5-a984-0762c5c938b1"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 7,
+      "run_id": "e5027ccb-33a5-4a7d-8e95-119710e9b2c0"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 8,
+      "run_id": "143c3e48-5731-488f-8e0b-2801b11244c9"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 1,
+      "run_id": "a3762627-1b2e-4129-a820-0991266f86c2"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 2,
+      "run_id": "20106bc8-c7fd-407a-9330-c3ed4e79a120"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 3,
+      "run_id": "ec85b0e5-5585-4c21-a13c-0ae570ace2db"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 4,
+      "run_id": "ce9ffcf0-b1d4-483a-87f1-fde905908047"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 5,
+      "run_id": "37e6bb68-e64b-4b4f-9d2b-655ce635bdff"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 6,
+      "run_id": "e4513b7b-a473-4080-b23b-ed84849a967d"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 7,
+      "run_id": "7419acd8-1b12-4668-9295-e0af160bc8e3"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 8,
+      "run_id": "5ef6b4ee-56f9-4f52-bf1f-153fcfda1ea3"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 1,
+      "run_id": "234054d8-c788-4ff7-8685-8400f4687a4e"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 2,
+      "run_id": "a2446036-aef2-47e0-89b5-ca29765c48cf"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 3,
+      "run_id": "e1676afa-9621-4725-8f58-343eea21046e"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 4,
+      "run_id": "4c27d4a8-7413-41a6-b5df-0e6e86287a16"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 5,
+      "run_id": "8f19f9a1-852a-427b-af2a-7f952f3fc61b"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 6,
+      "run_id": "c9bbb74d-ec41-48d6-be6a-9f7b9292ad80"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 7,
+      "run_id": "62e79bf1-78ea-4f48-93c5-b5fc54640c0b"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 8,
+      "run_id": "acc65b16-232f-42a9-9c9f-628bda5360e3"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 1,
+      "run_id": "78607279-d0b5-4ec8-be52-bfb262449442"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 2,
+      "run_id": "f41f8989-2fb8-45ff-8e1a-f083eb32db1b"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 3,
+      "run_id": "c008c31c-48ee-423a-92f2-8bd46babb725"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 4,
+      "run_id": "81618768-9e7e-473f-bfa4-660b12562b43"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 5,
+      "run_id": "7007fb09-e6ad-4bfb-9e66-c99f4952c732"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 6,
+      "run_id": "bfcba732-1f7a-4132-a880-b67871e6b9ea"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 7,
+      "run_id": "8697c427-09f9-4efd-b951-8dd1dd42a462"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 8,
+      "run_id": "b10b770a-9ed4-45d0-b1f9-1ab05df15323"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 1,
+      "run_id": "592b0fc7-a03f-418a-96b1-a0d7f861ea43"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 2,
+      "run_id": "a67c6189-02a0-425b-b2b6-d67bd8b0e382"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 3,
+      "run_id": "f34a0215-6bc3-4266-80db-6f3fc9d06b01"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 4,
+      "run_id": "50ffae69-3a64-4b7a-8a1f-a281edb09043"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 5,
+      "run_id": "38f4163c-767d-4474-be74-ddbda72801de"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 6,
+      "run_id": "46ea56b8-daa1-4ddc-ab86-d2d28eafccc4"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 7,
+      "run_id": "7ceeaa43-bf4a-4922-b103-04a311a43435"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "deepseek-flash",
+      "context_type": 8,
+      "run_id": "6bdff861-ea54-4147-bb76-ee66adfa4185"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 1,
+      "run_id": "4d64f395-e8e7-45dd-ba01-edac7cd5842b"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 2,
+      "run_id": "34e4c83c-884a-4032-bbc2-d2da7d013af5"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 3,
+      "run_id": "22d4aeb2-25a3-4671-8128-8986e24d701b"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 4,
+      "run_id": "600b8b4c-0117-4d95-a53d-731a79228245"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 5,
+      "run_id": "57312e05-63c9-4adf-a24a-2a8816db5777"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 6,
+      "run_id": "e653b86b-8c8d-4ac9-8a1b-31eefd562237"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 7,
+      "run_id": "e23e5f54-2bbb-434d-aaa8-b05cb80400b4"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "deepseek-flash",
+      "context_type": 8,
+      "run_id": "273a3444-0600-4eae-9120-daba9546218b"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 1,
+      "run_id": "0a0fc990-9824-4f79-9b11-816317e46cfb"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 2,
+      "run_id": "fc467810-f141-4c1e-a3fb-636ecb867771"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 3,
+      "run_id": "01c61ca8-f0b0-4cff-b861-a6e7085541a5"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 4,
+      "run_id": "d4ba9568-f0da-4a86-8c2a-0f7817e8c845"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 5,
+      "run_id": "336bb1c0-8d0e-402d-8912-60095f00dd51"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 6,
+      "run_id": "90527566-2aa6-43cd-ba0f-10285ae75c31"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 7,
+      "run_id": "3270fae9-972c-4f38-a30f-b4653ff77d54"
+    },
+    {
+      "task": 1,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 8,
+      "run_id": "7847b651-692e-41bd-a5dc-75cce42c47e2"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 1,
+      "run_id": "3d1793db-b149-48b2-820c-457216880907"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 2,
+      "run_id": "06ae6baf-ddfb-407c-987f-6f13fb74add0"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 3,
+      "run_id": "625db87a-5223-4a98-9741-3e490cee92d6"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 4,
+      "run_id": "8ff650a9-fe8f-4bda-bb0c-0fc3f64429db"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 5,
+      "run_id": "9170aea5-ed54-44eb-84bb-959cd36f33fc"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 6,
+      "run_id": "f3b8444d-127f-4b27-8b24-6ab1a8909178"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 7,
+      "run_id": "70abd389-3ff5-4e74-91a5-b53d01a007bb"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 8,
+      "run_id": "f4f5d2cf-c055-4f53-a229-4655b6956ef8"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 1,
+      "run_id": "03ff5a75-c370-4340-a50e-5c67e7a82883"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 2,
+      "run_id": "cbedf64e-24dd-4da7-a152-a500c646259e"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 3,
+      "run_id": "cdbaed5d-2955-4531-9898-d19c8c8c4fda"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 4,
+      "run_id": "79639457-fe5b-41b2-8fb6-f8580204b7ab"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 5,
+      "run_id": "6c7bb349-5c9f-48d2-ae17-d6c7f7b9afe5"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 6,
+      "run_id": "fec0bb46-d116-449a-8e06-43d56e44fd77"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 7,
+      "run_id": "6b0de23d-20b8-4197-b764-2f5c6c9fd2e5"
+    },
+    {
+      "task": 1,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 8,
+      "run_id": "322d7755-aa3e-418e-a116-92cd6a76de10"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 1,
+      "run_id": "35623456-a878-4c80-880d-7cb255fd0ce3"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 2,
+      "run_id": "13ecfa24-1b73-4d75-997f-791438c17d11"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 3,
+      "run_id": "b19a1f71-d12e-4ed4-96ff-956de8ecd60f"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 4,
+      "run_id": "3a3d64c5-0390-4c6c-aee9-717b735b5b0f"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 5,
+      "run_id": "adcf03d3-a990-42f2-a558-209ba918ecb9"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 6,
+      "run_id": "7200bebc-ab31-4e54-a27b-974d60008454"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 7,
+      "run_id": "3688c262-f551-473e-be7f-54588fe9274f"
+    },
+    {
+      "task": 2,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 8,
+      "run_id": "54d3b809-95bc-44e4-a6c6-8f4069db0add"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 1,
+      "run_id": "a3867aa1-740f-4379-b132-719ba11a50b5"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 2,
+      "run_id": "354e7bef-f1da-4917-86f7-77551b7fb731"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 3,
+      "run_id": "bb09c6f9-c04e-438a-83f9-98508c8a9fae"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 4,
+      "run_id": "3dc62a80-7ddd-47a0-a72c-f642109a6524"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 5,
+      "run_id": "ab5df2eb-70d3-4bd1-93ef-c2789d6f2eed"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 6,
+      "run_id": "1a01ce15-95ea-4f35-84b4-767a7b1f166d"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 7,
+      "run_id": "0b30f524-dbc4-4a2e-9408-efbf6bc5a06b"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 8,
+      "run_id": "c54007ef-cef0-436e-8427-1c389843b38c"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 1,
+      "run_id": "1be6c69b-5437-43a0-92f6-366e4ba48c91"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 2,
+      "run_id": "f4bb18c6-9c79-403d-b6fa-f155b2b94ba0"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 3,
+      "run_id": "03d06adf-11ed-43a0-9cb0-fb625b268479"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 4,
+      "run_id": "4dabc691-3ff8-4ea9-ba09-d866acedd944"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 5,
+      "run_id": "52e6e610-73ba-459d-a97d-c4585d945790"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 6,
+      "run_id": "21bf91c6-b0f0-46e5-8b57-dc8aaee7dc66"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 7,
+      "run_id": "60190f2f-9d0b-4de6-8073-c5cf76fe44d8"
+    },
+    {
+      "task": 2,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 8,
+      "run_id": "a6fff049-f1b3-4f48-b37c-312cfc550405"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 1,
+      "run_id": "4f0932ae-ef5a-4e91-a243-ae03a6646830"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 2,
+      "run_id": "79851118-d1b7-487a-8c95-c7afabc2f505"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 3,
+      "run_id": "948c0d48-0f11-4a5d-8980-3ed8e2bcc444"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 4,
+      "run_id": "5c422075-35df-4ea1-a09b-1293297e73c9"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 5,
+      "run_id": "3bb4ad0a-c7fb-47cb-a958-8a3ac08992c9"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 6,
+      "run_id": "2a48e0b4-21f8-4536-aa9f-e3017c8c99c8"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 7,
+      "run_id": "0f84d8aa-ee5c-41f9-b371-2b52693b63d6"
+    },
+    {
+      "task": 3,
+      "condition": "Agent-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 8,
+      "run_id": "74a21dcf-001b-44cf-98e4-838798cd9054"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 1,
+      "run_id": "8582c321-abd1-482a-b471-8bfdb25f5424"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 2,
+      "run_id": "6bb523dc-a6d9-47dc-b8c4-697c4734b0c6"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 3,
+      "run_id": "2f4ea0bd-7480-42ea-b553-51ca5a185050"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 4,
+      "run_id": "41405c8a-5606-4323-9534-722be1895a6d"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 5,
+      "run_id": "b7ade785-5069-4f05-87e2-5e8a3e41f967"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 6,
+      "run_id": "aa8be5da-88e9-443f-9b23-9c56502b4568"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 7,
+      "run_id": "11a519c2-413b-44ae-a2f4-f1010f3e0bd6"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck",
+      "model": "gpt-6-luna",
+      "context_type": 8,
+      "run_id": "b50527e2-1039-41be-b425-3aafaeaf9e4a"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 1,
+      "run_id": "b9816c45-8a6c-4d7a-a8ac-1c041bcc0d61"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 2,
+      "run_id": "7726b867-9fea-4dd9-a2eb-6d87eb5c4008"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 3,
+      "run_id": "56b7a46e-3359-4292-a364-b33932905c11"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 4,
+      "run_id": "472a7603-a352-498e-bfda-5e8ce6c951e5"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 5,
+      "run_id": "1adf90a3-7a7e-421d-85e8-69c149bcc503"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 6,
+      "run_id": "41f734a9-993f-4d78-b732-77fe50a7a106"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 7,
+      "run_id": "c4a9f03b-9c41-4622-8700-c1535dfa55a9"
+    },
+    {
+      "task": 3,
+      "condition": "Static-Ck+Repo",
+      "model": "gpt-6-luna",
+      "context_type": 8,
+      "run_id": "b1ac9797-e1d4-401e-b61c-0343bb47ac70"
+    }
+  ]
+}

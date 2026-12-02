@@ -1,0 +1,25 @@
+spring:
+  devtools:
+    restart:
+      enabled: false
+    livereload:
+      enabled: false
+  threads:
+    virtual:
+      enabled: false
+  task:
+    execution:
+      pool:
+        core-size: 1
+        max-size: 1
+        queue-capacity: 0
+      shutdown:
+        await-termination: true
+        await-termination-period: 650s
+  lifecycle:
+    timeout-per-shutdown-phase: 650s
+server:
+  shutdown: graceful
+logging:
+  file:
+    name: ${EXPERIMENT_LOG_PATH:./logs/official.log}

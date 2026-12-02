@@ -1,0 +1,52 @@
+<section *ngIf="runId" class="usage-panel">
+  <h3>Consumo da execução</h3>
+  <p *ngIf="error()" role="alert">{{ error() }}</p>
+  <ng-container *ngIf="usage() as run">
+    <p>{{ run.mode }} · C{{ run.contextType }} · {{ run.savedItems }}/{{ run.selectedItems }} itens · {{ run.status }}</p>
+    <p class="run-id">{{ run.runId }}</p>
+    <div class="usage-grid">
+      <div><strong>{{ number(run.totals.inputTokens) }}</strong><span>Tokens de entrada</span></div>
+      <div><strong>{{ number(run.totals.outputTokens) }}</strong><span>Tokens de saída</span></div>
+      <div><strong>{{ number(run.totals.totalTokens) }}</strong><span>Tokens totais reportados</span></div>
+      <div><strong>{{ run.totals.records }}</strong><span>{{ run.recordSource === 'LEGACY_PHASES' ? 'Registros de fase' : 'Chamadas registradas' }}</span></div>
+      <div><strong>{{ run.totals.errorsRecorded }}</strong><span>Erros registrados</span></div>
+      <div><strong>{{ seconds(run.totals.modelMillis) }}</strong><span>Tempo somado de modelo</span></div>
+      <div><strong>{{ seconds(run.wallMillis) }}</strong><span>Tempo total da execução</span></div>
+    </div>
+    <p *ngIf="run.totals.missingInput || run.totals.missingOutput || run.totals.missingTotal">
+      Registros sem tokens: entrada {{ run.totals.missingInput }}, saída {{ run.totals.missingOutput }}, total {{ run.totals.missingTotal }}.
+    </p>
+    <details><summary>Consumo por fase e cobertura da coleta</summary>
+      <p *ngFor="let phase of run.phases">{{ phase.phase }}: {{ phase.usage.records }} registros,
+        {{ number(phase.usage.totalTokens) }} tokens, {{ seconds(phase.usage.modelMillis) }}, {{ phase.usage.errorsRecorded }} erros.
+        Totais indisponíveis: {{ phase.usage.missingTotal }}.</p>
+      <p *ngFor="let notice of run.notices">{{ notice }}</p>
+      <p>Fonte: {{ run.recordSource }}. Tokens são informados pelo provedor; não são estimativas por caracteres.</p>
+    </details>
+    <button type="button" (click)="exportCsv(run)">Exportar consumo CSV</button>
+    <label>Comparar com outra execução
+      <input [(ngModel)]="comparisonRunId" placeholder="Run ID da outra execução" />
+    </label>
+    <button type="button" (click)="compare()" [disabled]="!comparisonRunId.trim()">Carregar comparação</button>
+    <p *ngIf="comparisonError()" role="alert">{{ comparisonError() }}</p>
+    <ng-container *ngIf="other() as second">
+      <p class="run-id">{{ second.mode }} · {{ second.runId }}</p>
+      <p *ngIf="issues(run, second).length === 0">As configurações registradas e os itens coincidem. Isso permite descrever o consumo; isoladamente, não demonstra superioridade estatística.</p>
+      <div *ngIf="issues(run, second).length"><strong>A comparação exige ressalvas:</strong><p *ngFor="let issue of issues(run, second)">{{ issue }}</p></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Medida</th><th>Execução selecionada</th><th>Outra execução</th></tr></thead>
+        <tbody>
+          <tr><td>Tokens de entrada</td><td>{{ number(run.totals.inputTokens) }}</td><td>{{ number(second.totals.inputTokens) }}</td></tr>
+          <tr><td>Tokens de saída</td><td>{{ number(run.totals.outputTokens) }}</td><td>{{ number(second.totals.outputTokens) }}</td></tr>
+          <tr><td>Tokens totais</td><td>{{ number(run.totals.totalTokens) }}</td><td>{{ number(second.totals.totalTokens) }}</td></tr>
+          <tr><td>Registros</td><td>{{ run.totals.records }}</td><td>{{ second.totals.records }}</td></tr>
+          <tr><td>Erros registrados</td><td>{{ run.totals.errorsRecorded }}</td><td>{{ second.totals.errorsRecorded }}</td></tr>
+          <tr><td>Tempo de modelo</td><td>{{ seconds(run.totals.modelMillis) }}</td><td>{{ seconds(second.totals.modelMillis) }}</td></tr>
+          <tr><td>Tempo total</td><td>{{ seconds(run.wallMillis) }}</td><td>{{ seconds(second.wallMillis) }}</td></tr>
+        </tbody>
+      </table></div>
+      <p *ngFor="let notice of second.notices">{{ notice }}</p>
+      <button type="button" (click)="exportCsv(second)">Exportar outra execução CSV</button>
+    </ng-container>
+  </ng-container>
+</section>
